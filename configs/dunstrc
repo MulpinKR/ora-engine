@@ -1,0 +1,47 @@
+[global]
+    monitor = 0
+    follow = mouse
+    geometry = "300x5-10+40"
+    progress_bar = true
+    progress_bar_height = 10
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 300
+    icons_rnd_size = false
+    icon_position = left
+    icon_size = 32
+    icon_path = /usr/share/icons/Arc/status/48:/usr/share/icons/Arc/status/64:/usr/share/icons/Arc/apps/48:/usr/share/icons/Arc/apps/64
+    sticky_history = true
+    history_length = 20
+    show_age_threshold = 60
+    sort = true
+    indicate_hidden = true
+    line_height = 0
+    notification_height = 0
+    separator_height = 2
+    padding = 8
+    horizontal_padding = 8
+    frame_width = 3
+    frame_color = "#FF8C00"
+    separator_color = frame
+    background = "#1A1A1A"
+    foreground = "#FFA500"
+    font = JetBrainsMono Nerd Font 12
+
+[urgency_low]
+    background = "#1A1A1A"
+    foreground = "#FFA500"
+    frame_color = "#FF8C00"
+    timeout = 5
+
+[urgency_normal]
+    background = "#1A1A1A"
+    foreground = "#FFA500"
+    frame_color = "#FF8C00"
+    timeout = 10
+
+[urgency_critical]
+    background = "#1A1A1A"
+    foreground = "#FF4500"
+    frame_color = "#FF4500"
+    timeout = 0

@@ -1,0 +1,8 @@
+# Ignore backup files
+*.bak
+*.backup*
+.DS_Store
+Thumbs.db
+
+# Ignore user-specific files
+.kb_layout

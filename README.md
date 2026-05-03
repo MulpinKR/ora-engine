@@ -14,7 +14,7 @@ A modern, orange-themed i3wm rice setup for Linux.
 
 ## Screenshots
 
-*Add your screenshots here*
+*Sorry i dont have screenshots bc i forgot that and delete i3wm*
 
 ## Requirements
 
